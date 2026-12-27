@@ -1,0 +1,11 @@
+/* projects.css */
+.gallery { display: grid; grid-template-columns: repeat(3, 1fr); gap: 1.5rem; }
+.card { background: #fff; border: 1px solid #cbd5e8; border-radius: 10px; overflow: hidden; transition: transform 0.25s, box-shadow 0.25s; }
+.card:hover { transform: translateY(-6px); box-shadow: 0 10px 24px rgba(20, 33, 61, 0.18); }
+.card img { width: 100%; }
+.card div { padding: 1.2rem; }
+.tech { font-weight: 600; font-size: 0.95rem; }
+summary { color: #2747d9; cursor: pointer; }
+.featured { display: grid; grid-template-columns: 1.3fr 1fr; align-items: center; border: 3px solid #ffb703; }
+@media (max-width: 850px) { .gallery { grid-template-columns: repeat(2, 1fr); } }
+@media (max-width: 600px) { .gallery, .featured { grid-template-columns: 1fr; } }

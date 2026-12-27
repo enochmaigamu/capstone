@@ -1,0 +1,9 @@
+/* contact.css */
+.contact-layout { display: grid; grid-template-columns: 1fr 1.4fr; gap: 2rem; align-items: start; }
+address { font-style: normal; overflow-wrap: anywhere; }
+address ul { list-style: none; }
+form { display: flex; flex-direction: column; gap: 0.4rem; background: #fff; padding: 1.5rem; border-radius: 10px; }
+label { font-weight: 600; }
+input, textarea { width: 100%; font: inherit; padding: 0.7rem; border: 2px solid #9aa8c7; border-radius: 6px; margin-bottom: 0.6rem; }
+input:focus, textarea:focus { outline: none; border-color: #2747d9; box-shadow: 0 0 0 4px rgba(39, 71, 217, 0.2); }
+@media (max-width: 700px) { .contact-layout { grid-template-columns: 1fr; } }

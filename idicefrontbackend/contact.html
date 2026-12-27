@@ -1,0 +1,62 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Contact | Enoch Maigamu</title>
+  <link href="https://fonts.googleapis.com/css2?family=Bricolage+Grotesque:wght@600;800&family=Source+Sans+3:wght@400;600&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="CSS/base.css">
+  <link rel="stylesheet" href="CSS/header.css">
+  <link rel="stylesheet" href="CSS/footer.css">
+  <link rel="stylesheet" href="CSS/contact.css">
+</head>
+<body>
+  <!-- Shared header -->
+  <header class="site-header">
+    <a class="logo" href="index.html">Enoch Maigamu</a>
+    <nav aria-label="Main">
+      <ul>
+        <li><a href="index.html">Home</a></li>
+        <li><a href="about.html">About</a></li>
+        <li><a href="projects.html">Projects</a></li>
+        <li><a href="skills.html">Skills</a></li>
+        <li><a href="contact.html" class="active" aria-current="page">Contact</a></li>
+      </ul>
+    </nav>
+  </header>
+
+  <main class="container">
+    <section class="intro">
+      <h1>Let’s work together</h1>
+      <p>Tell me about your project or opportunity.</p>
+    </section>
+    <section class="contact-layout">
+      <!-- Contact information -->
+      <address>
+        <h2>Contact details</h2>
+        <p>Email: <a href="mailto:enochmaigamu@gmail.com">enochmaigamu@gmail.com</a></p>
+        <p>Location: Nigeria</p>
+        <ul><li><a href="https://github.com/">GitHub</a></li><li><a href="https://www.linkedin.com/">LinkedIn</a></li><li><a href="https://x.com/">X</a></li></ul>
+      </address>
+      <!-- Contact form (frontend only) -->
+      <form>
+        <label for="name">Full name</label>
+        <input type="text" id="name" name="name" required>
+        <label for="email">Email address</label>
+        <input type="email" id="email" name="email" required>
+        <label for="subject">Subject</label>
+        <input type="text" id="subject" name="subject" required>
+        <label for="message">Message</label>
+        <textarea id="message" name="message" rows="6" required></textarea>
+        <button class="button" type="submit">Send message</button>
+      </form>
+    </section>
+  </main>
+
+  <!-- Shared footer -->
+  <footer class="site-footer">
+    <p>&copy; 2026 Enoch Maigamu. All rights reserved.</p>
+    <ul><li><a href="https://github.com/">GitHub</a></li><li><a href="https://www.linkedin.com/">LinkedIn</a></li><li><a href="https://x.com/">X</a></li></ul>
+  </footer>
+</body>
+</html>

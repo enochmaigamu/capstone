@@ -1,0 +1,4 @@
+/* about.css */
+.two-column { display: grid; grid-template-columns: 1fr 1.5fr; gap: 2.5rem; align-items: center; }
+.two-column img { border-radius: 12px; border: 6px solid #fff; }
+@media (max-width: 700px) { .two-column { grid-template-columns: 1fr; } }

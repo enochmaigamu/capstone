@@ -1,0 +1,6 @@
+/* header.css */
+.site-header { position: sticky; top: 0; z-index: 10; display: flex; flex-wrap: wrap; justify-content: space-between; align-items: center; gap: 0.5rem; padding: 1rem 5%; background: #14213d; }
+.logo { color: #fff; text-decoration: none; font: 800 1.3rem "Bricolage Grotesque", Arial, sans-serif; }
+.site-header ul { display: flex; flex-wrap: wrap; gap: 1.2rem; list-style: none; }
+.site-header nav a { color: #fff; text-decoration: none; border-bottom: 3px solid transparent; }
+.site-header nav a:hover, .site-header nav a.active { border-color: #ffb703; }
